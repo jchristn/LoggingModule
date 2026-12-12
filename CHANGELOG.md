@@ -1,5 +1,17 @@
 # Change Log
 
+## v2.4.3
+
+Security dependency update. No API or behavior changes; this is a drop-in upgrade from 2.4.2.
+
+- Updated `System.Text.Json` (10.0.12 → 10.0.16) in the library and the bundled `SyslogServer`, resolving two high-severity denial of service advisories: CVE-2026-128145 (GHSA-jhxf-6qff-p2jg) and CVE-2026-136570 (GHSA-mr7c-36pq-2g89).
+- Updated `Microsoft.Extensions.Logging.Abstractions` and `System.Diagnostics.DiagnosticSource` (10.0.12 → 10.0.16) in the library, and `Microsoft.Extensions.Logging` (10.0.12 → 10.0.16) in the test projects, to stay on the same servicing release.
+- `SyslogServer` is now versioned 2.4.3 to align with the library.
+
+## v2.4.2
+
+- NuGet packaging fixes: updated the copyright, set the repository type to `git`, enabled Source Link, and removed empty icon and license URL elements. No code changes.
+
 ## v2.4.1
 
 Console output for containers and services. This is a patch release with no behavior change for existing code.

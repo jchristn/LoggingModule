@@ -267,14 +267,16 @@ Each test category includes both success and failure cases with clear pass/fail 
 ## Dependencies
 
 - **.NET Standard 2.0+** / **.NET Framework 4.6.2+** / **.NET 8.0+**
-- **Microsoft.Extensions.Logging.Abstractions** (10.0.12)
-- **System.Text.Json** (10.0.12)
-- **System.Diagnostics.DiagnosticSource** (10.0.12, non-net10.0 targets)
+- **Microsoft.Extensions.Logging.Abstractions** (10.0.16)
+- **System.Text.Json** (10.0.16)
+- **System.Diagnostics.DiagnosticSource** (10.0.16, non-net10.0 targets)
 - SyslogServer uses System.Text.Json source generation (`SettingsJsonContext`); it has no other dependencies
 
 ## Version History
 
-- **v2.4.1** - Latest release: `LoggingSettings.DetectConsole` for console output in containers and services (see CHANGELOG.md)
+- **v2.4.3** - Latest release: `System.Text.Json` 10.0.16 security update (see CHANGELOG.md)
+- **v2.4.2** - NuGet packaging fixes
+- **v2.4.1** - `LoggingSettings.DetectConsole` for console output in containers and services (see CHANGELOG.md)
 - **v2.4.0** - Native AOT and trimming support, reflection-free `LogEntry.ToJson()`, `ToJson(JsonSerializerOptions)`, native SyslogServer (see CHANGELOG.md)
 - **v2.3.0** - Built-in metrics and traces
 - **v2.0.9** - Async, structured logging, ILogger integration

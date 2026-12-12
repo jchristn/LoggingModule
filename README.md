@@ -7,7 +7,7 @@
 
 SyslogLogging is a C# logging library for syslog, console, and file destinations. It supports synchronous and asynchronous logging, structured log entries, `Microsoft.Extensions.Logging` integration, file retention management, built-in OpenTelemetry-compatible metrics and traces, and Native AOT and trimmed applications.
 
-Current release: `2.4.1`
+Current release: `2.4.3`
 
 Target builds:
 - `.NET Standard 2.0`
@@ -32,7 +32,15 @@ Target builds:
 - Native AOT and trimming compatible on `.NET 8.0` and `.NET 10.0`, with zero trim or AOT warnings
 - Shared Touchstone test coverage exposed through CLI, xUnit, and NUnit runners
 
-## What's New in 2.4.1
+## What's New in 2.4.3
+
+- Security dependency update: `System.Text.Json` `10.0.16` resolves two high-severity denial of service advisories, CVE-2026-128145 and CVE-2026-136570. `Microsoft.Extensions.Logging.Abstractions` and `System.Diagnostics.DiagnosticSource` are also updated to `10.0.16`. No API or behavior changes; a drop-in upgrade from 2.4.2.
+
+### Previously in 2.4.2
+
+- NuGet packaging fixes, including Source Link. No code changes.
+
+### Previously in 2.4.1
 
 - Added `LoggingSettings.DetectConsole` (default `true`, no behavior change). Set it to `false` before setting `EnableConsole` to `true` to turn on console output in containers, Kubernetes pods, systemd services, or with redirected stdout, where the interactive terminal check would otherwise leave console logging off. See [Console Output in Containers and Services](#console-output-in-containers-and-services).
 
